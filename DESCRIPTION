@@ -1,0 +1,18 @@
+Package: cascadelink
+Type: Package
+Title: Record Linkage by a Cascade of Exact then Fuzzy Matching Steps
+Version: 0.1.0
+Authors@R: person("Sunjung", "Yoon", email = "7sunjung@gmail.com", role = c("aut", "cre"))
+Description: Links two datasets that share no common identifier. Records are
+    first joined on exact keys in a cascade of steps that runs from the most
+    to the least specific, then the records still unmatched are compared with
+    string similarity (Jaro-Winkler by default) within exact blocks. Each step
+    accepts a link only when it is unambiguous, can veto candidate pairs with
+    user checks, and can be scored on a subset with known true links.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: data.table (>= 1.14), stringdist (>= 0.9)
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2
